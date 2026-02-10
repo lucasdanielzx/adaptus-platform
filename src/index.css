@@ -1,0 +1,26 @@
+/* 1. Importando a fonte Poppins do Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+/* 2. Diretivas do Tailwind */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* 3. Configuração Global e Dark Mode Suave */
+@layer base {
+  /* Define a fonte padrão para todo o site */
+  html {
+    font-family: 'Poppins', sans-serif;
+    scroll-behavior: smooth;
+  }
+
+  /* Define as cores padrão do corpo (claro e escuro) */
+  body {
+    @apply bg-slate-50 text-slate-900 transition-colors duration-300;
+  }
+
+  /* Quando a classe 'dark' estiver ativa no HTML, muda o fundo e texto */
+  .dark body {
+    @apply bg-slate-900 text-white;
+  }
+}
